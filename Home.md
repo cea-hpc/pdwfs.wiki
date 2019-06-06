@@ -2,7 +2,7 @@
 
 ## Ideas
 * implement I/O libc calls to allow removing an entire directory (i.e. have "rm -r _directory_" works): the -at calls family, unlinkat, newstatat, etc,
-* remove the inode layer and the handling of directories in pdwfs (basically just intercept the read/write calls),
+* remove the inode layer and the handling of directories in pdwfs (basically just intercept the read/write calls using the full path as a key in Redis), workflow setup process would consist in making sure it works on normal filesystem (to test file and directory operations), then switch to pdwfs,
 * implement different data distribution strategy among the Redis instances for better locality awareness: per stripe, per file, per producer, 
 * SLURM plugin to setup and teardown the Redis servers infrastructure,
 * writers for asynchronous I/O (software burst buffer), processes running next to Redis instances that write new Redis file data on filesystem
