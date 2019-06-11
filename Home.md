@@ -14,4 +14,5 @@
 * read-cache mode: Redis instances used as read cache for files on FS, 2 options: files are read by the application and sent in Redis for caching or a dedicated reader process receives read notifications from a channel and push file data in Redis instances
 * gather stats from Redis instances (max rss, clients, keys, etc) into the central Redis instance and dump in a file on teardown
 * refactor the C layer as a "stackable" plugin system to facilitate hooking up custom implementations of I/O calls, the "libc" and "redisfs" being two different implementations, other possible implementations are: "/dev/null" to drop everything (like a dry run),
+* integration/coupling with Darshan I/O characterization tool
  
