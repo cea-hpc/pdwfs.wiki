@@ -20,4 +20,4 @@
 * implement optional producer-consumer pattern with blocking open call on consumer side (waiting for file to be produced and completed by producers) and automatic file deletion when all declared consumers are finished with the file, the pattern was implemented in the first version of PaDaWAn in Python
 * add the possibility to intercept libc I/O calls by using the wrapping feature of the linker (ld --wrap=) instead of LD_PRELOAD, see this [article](https://archive.is/xuckc#selection-169.0-169.50)
 * implement a FUSE version of pdwfs
-* set up and run the IO500 benchmark, just for fun...
+* set up and run the IO500 benchmark as a profiling tool
