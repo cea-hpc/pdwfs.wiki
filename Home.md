@@ -21,3 +21,4 @@
 * add the possibility to intercept libc I/O calls by using the wrapping feature of the linker (ld --wrap=) instead of LD_PRELOAD, see this [article](https://archive.is/xuckc#selection-169.0-169.50)
 * implement a FUSE version of pdwfs
 * set up and run the IO500 benchmark as a profiling tool
+* check [GekkoFS](https://github.com/NGIOproject/GekkoFS)
